@@ -1749,6 +1749,72 @@
         "erfuellt": "»Aaron und Hur stützten seine Arme, einer links, einer rechts. So blieben sie oben, bis die Sonne unterging.« Niemand muss alles allein tragen.",
         "bibelstelle": "2. Mose 17,12"
       }
+    },
+    {
+      "id": "petrus",
+      "name": "Petrus",
+      "beiname": "Der Gott mehr gehorchte als Menschen",
+      "ortId": "francke-heim",
+      "thema": "bekennen",
+      "themaLabel": "Bekennen & Widerstehen",
+      "seltenheit": "legende",
+      "emoji": "🗝️",
+      "farbe": "#7a5a3a",
+      "muster": "weg",
+      "kurzvorstellung": "Der Fischer, der Jesus verleugnete — und später vor dem Hohen Rat sagte: »Man muss Gott mehr gehorchen als den Menschen.«",
+      "dialog": [
+        {
+          "sprecher": "figur",
+          "text": "Ich bin Petrus. Ehrlich gesagt: Mutig war ich nicht immer. In der Nacht, als sie Jesus verhaftet haben, hab ich dreimal gesagt: »Ich kenne ihn nicht.« Aus Angst. Später haben sie mich vor den Hohen Rat gestellt und mir verboten, von Jesus zu reden. Da hab ich gesagt: »Man muss Gott mehr gehorchen als den Menschen.«"
+        },
+        {
+          "sprecher": "du",
+          "optionen": [
+            {
+              "text": "Was hat sich bei dir verändert?",
+              "reaktion": "Ich bin nicht plötzlich ein Held geworden. Aber Jesus hat mich nach meinem Versagen nicht fallen lassen. Dreimal hat er mich gefragt: »Hast du mich lieb?« Wer weiß, dass er getragen ist, auch nach dem Scheitern, der kann irgendwann aufrecht stehen."
+            },
+            {
+              "text": "Was hat das mit diesem Haus zu tun?",
+              "reaktion": "Mein Satz wurde zum Satz der Bekennenden Kirche. Euer Pfarrer Theile hat sich in der NS-Zeit danach gerichtet: Er half Verfolgten und kam dafür ins Gefängnis, wie ich. Und gleichzeitig hat er dieses Haus gebaut — damit die Gemeinde einen Ort hat, an dem man sich nicht verbiegen muss."
+            }
+          ]
+        },
+        {
+          "sprecher": "figur",
+          "text": "Mich hat übrigens ein Engel aus dem Gefängnis geholt, die Ketten fielen einfach ab. Bei Theile war es nüchterner: ein paar Wochen Haft, dann wieder raus. Später wohnte er hier mit seiner Familie, weil das Pfarrhaus zerbombt war. Fast vierzig Jahre war das Haus Heimat für die Gemeinde. Seit 1976 gehört es nicht mehr dazu. Aber was hier mutig gesagt wurde, das bleibt."
+        }
+      ],
+      "impuls": "»Man muss Gott mehr gehorchen als den Menschen.« Petrus hat das nicht immer geschafft — und Gott hat ihn trotzdem nicht fallen lassen. Wo merkst du, dass viele etwas mitmachen, das nicht richtig ist? Was würde dir helfen, aufrecht zu bleiben?",
+      "frage": {
+        "typ": "multiple-choice",
+        "schwierigkeit": 2,
+        "frage": "Was antwortete Petrus, als der Hohe Rat ihm verbot, von Jesus zu reden?",
+        "antworten": [
+          "»Man muss Gott mehr gehorchen als den Menschen.«",
+          "»Ich kenne diesen Menschen nicht.«",
+          "»Ich werde schweigen, wenn ihr es befehlt.«",
+          "»Herr, wohin sollen wir gehen?«"
+        ],
+        "richtig": 0,
+        "erklaerung": "Vor dem Hohen Rat sagten Petrus und die anderen Apostel: »Man muss Gott mehr gehorchen als den Menschen.« Derselbe Petrus hatte Jesus einige Wochen vorher dreimal verleugnet. Der Satz wurde in der NS-Zeit zu einem Leitwort der Bekennenden Kirche.",
+        "bibelstelle": "Apostelgeschichte 5,27-32",
+        "bibellink": "https://www.die-bibel.de/bibel/BB/ACT.5.27-ACT.5.32"
+      },
+      "kartenspruch": "Man muss Gott mehr gehorchen als den Menschen.",
+      "ar": {
+        "suche": "seite",
+        "geste": {
+          "typ": "schuetteln",
+          "art": "ketten",
+          "symbol": "⛓️",
+          "anzahl": 6
+        },
+        "einladung": "Hey {name}! Ich bin Petrus. Einmal saß ich im Gefängnis, an zwei Soldaten gekettet. Dann kam ein Engel. Hilf mir, die Ketten abzuschütteln!",
+        "auftrag": "⛓️ Schüttel dein Handy, bis die Ketten abfallen.",
+        "erfuellt": "»Steh schnell auf!« Und die Ketten fielen von seinen Händen. Was Menschen festhalten wollen, kann Gott lösen.",
+        "bibelstelle": "Apostelgeschichte 12,7"
+      }
     }
   ]
 }

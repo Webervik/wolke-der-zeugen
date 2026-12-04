@@ -455,7 +455,7 @@
         </div>
         ${window.Store.hatSiegel(ort.id) ? `<div class="ort-siegel" title="Orts-Siegel">✦</div>` : ""}
       </header>
-      ${ort.denkmal ? `<div class="denkmal-band">🕯️ Erinnerungsort — die Kirche stand hier ${esc(ort.jahre)}</div>` : ""}
+      ${ort.denkmal ? `<div class="denkmal-band">🕯️ ${esc(ort.denkmalText || "Erinnerungsort — die Kirche stand hier " + ort.jahre)}</div>` : ""}
       ${ort.hinweis ? `<div class="ort-respekt">${esc(ort.hinweis)}</div>` : ""}
       <p class="ort-beschreibung">${esc(ort.beschreibung)}</p>
       ${nachbarnHTML(ort)}

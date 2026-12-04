@@ -15,7 +15,7 @@
 
   // Reihenfolge des gestrichelten Pilgerwegs auf der Karte (geografischer Bogen West → Nord → Südost).
   // Kitas und Hort liegen direkt neben einer Kirche ("nebenAn" in orte.json) und hängen dort als kleine Medaillons.
-  const WEG_REIHENFOLGE = ["waldhaus", "dorfkirche", "hohenlohe", "gartenstadt", "zuversichtskirche", "staakentreff", "ernst-lange-haus", "heerstrasse-nord"];
+  const WEG_REIHENFOLGE = ["waldhaus", "dorfkirche", "hohenlohe", "gartenstadt", "zuversichtskirche", "staakentreff", "ernst-lange-haus", "francke-heim", "heerstrasse-nord"];
   const NACHBAR_ABSTAND = 54;   // px vom Medaillon der Kirche
   const NACHBAR_SKALA = 0.62;
 
@@ -215,8 +215,10 @@
 
   /* Beschriftungen, die sich überlappen würden: die obere wandert über das Medaillon. */
   function labelSeiten(pos) {
-    const orte = window.Daten.orte.filter(o => !istNachbar(o));
+    // Orte mit fester Beschriftungsseite (orte.json → labelSeite) nehmen nicht an der Prüfung teil
+    const orte = window.Daten.orte.filter(o => !istNachbar(o) && !o.labelSeite);
     const seite = {};
+    window.Daten.orte.forEach(o => { if (o.labelSeite) seite[o.id] = o.labelSeite; });
     const box = o => {
       const w = kurzname(o).length * 8.6 + 12;
       return { x1: pos[o.id].x - w / 2, x2: pos[o.id].x + w / 2, y1: pos[o.id].y + 38, y2: pos[o.id].y + 82 };
@@ -240,9 +242,11 @@
     const wartetBegegnung = wartet(ort);
     const klein = istNachbar(ort);
     const oben = seite === "oben";
-    const yName = oben ? -42 : 50;
-    const yJahre = oben ? -56 : 64;
-    const yDist = oben ? (ort.denkmal ? -70 : -56) : (ort.denkmal ? 78 : 64);
+    const seitlich = seite === "rechts" || seite === "links";
+    const yName = seitlich ? 2 : oben ? -42 : 50;
+    const yJahre = seitlich ? 16 : oben ? -56 : 64;
+    const yDist = seitlich ? (ort.denkmal ? 30 : 16) : oben ? (ort.denkmal ? -70 : -56) : (ort.denkmal ? 78 : 64);
+    const tx = seite === "rechts" ? ` x="38" text-anchor="start"` : seite === "links" ? ` x="-38" text-anchor="end"` : ` text-anchor="middle"`;
 
     const ringKlasse = ort.denkmal ? "medaillon-ring denkmal" : "medaillon-ring";
     // Strahlen um einen Ort, an dem jemand wartet
@@ -263,9 +267,9 @@
       <text y="9" text-anchor="middle" class="medaillon-icon">${ort.icon}</text>
       ${wartetBegegnung ? `<g class="medaillon-ruf" transform="translate(-22,-22)"><circle r="11.5" fill="url(#med-gold)" stroke="var(--gold-tief)"/><text y="4.5" text-anchor="middle" class="medaillon-siegel">!</text></g>` : ""}
       ${siegel ? `<g transform="translate(22,-22)"><circle r="11.5" fill="url(#med-gold)" stroke="var(--gold-tief)"/><text y="4.5" text-anchor="middle" class="medaillon-siegel">✦</text></g>` : ""}
-      ${klein ? "" : `<text y="${yName}" text-anchor="middle" class="medaillon-name">${esc(kurzname(ort))}</text>
-      ${ort.denkmal ? `<text y="${yJahre}" text-anchor="middle" class="medaillon-jahre">${esc(ort.jahre || "")}</text>` : ""}
-      <text y="${yDist}" text-anchor="middle" class="medaillon-distanz" data-dist="${ort.id}">${distanzText(ort)}</text>`}
+      ${klein ? "" : `<text y="${yName}"${tx} class="medaillon-name">${esc(kurzname(ort))}</text>
+      ${ort.denkmal ? `<text y="${yJahre}"${tx} class="medaillon-jahre">${esc(ort.jahre || "")}</text>` : ""}
+      <text y="${yDist}"${tx} class="medaillon-distanz" data-dist="${ort.id}">${distanzText(ort)}</text>`}
       </g>
     </g>`;
   }

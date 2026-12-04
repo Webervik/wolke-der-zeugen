@@ -505,10 +505,18 @@
         setTimeout(() => ha.remove(), 1200);
       }
       if (art === "tamburin") schelle();
+      // Petrus: Mit jedem Rütteln lockern sich die Ketten — am Ende fallen sie ab
+      if (art === "ketten") symbol.style.transform = `translate(-50%, -50%) rotate(${(zahl % 2 ? -1 : 1) * (4 + zahl * 2)}deg)`;
       ctx.vibriere(20);
       ctx.fortschritt(zahl / n, `${zahl} / ${n}`);
       if (zahl >= n) {
         beendet = true;
+        if (art === "ketten") {
+          symbol.style.transform = "";
+          symbol.textContent = "🔓";
+          Fx.funken(symbol, { anzahl: 12, formen: ["zeichen"], zeichen: ["⛓️"], kraft: [3, 7], groesse: [4, 6], schwerkraft: 0.25, dauer: [900, 1400] });
+          Fx.strahlen(symbol, { laenge: 160 });
+        }
         aufraeumen();
         ctx.fertig();
       }

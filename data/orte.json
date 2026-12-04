@@ -75,7 +75,8 @@
       "layoutY": 0.52,
       "radiusMeter": 75,
       "seite": "https://www.staaken-evangelisch.de/mit-uns/standorte/ernst-lange-haus",
-      "kurzname": "Ernst-Lange-Haus"
+      "kurzname": "Ernst-Lange-Haus",
+      "labelSeite": "links"
     },
     {
       "id": "waldhaus",
@@ -266,6 +267,30 @@
       "seite": "https://www.spandau-evangelisch.de/kita/liste/hort-staaken",
       "kameraAus": true,
       "hinweis": "🎒 Hier sind Schulkinder. Bleib auf dem Gehweg und geh nicht aufs Hort-Gelände. Die Kamera bleibt an diesem Ort aus."
+    },
+    {
+      "id": "francke-heim",
+      "name": "August-Hermann-Francke-Heim",
+      "kurzname": "Francke-Heim",
+      "untertitel": "Gemeindehaus der Bekennenden Kirche · 1938–1976",
+      "beschreibung": "1937/38 ließ Pfarrer Johannes Theile hier – damals »Straße 360«, heute Cosmarweg – ein Gemeindehaus für die Menschen der neuen Siedlung südlich der Lehrter Bahn bauen. Eingeweiht wurde es am 18. April 1938, mitten in der NS-Zeit. Theile gehörte zur Bekennenden Kirche: Er half Verfolgten und saß 1937 einige Wochen in Haft, weil er eine verbotene Kollekte gehalten hatte. Als im Krieg das Pfarrhaus in der Hauptstraße 31 zerbombt wurde, zog er mit seiner Familie hierher. Nach der Teilung Staakens war das Haus Gemeindehaus der Gemeinde im Westen; ab 1966 feierten hier sogar die katholischen Nachbarn Gottesdienst. Am 1. Mai 1976 gab die Gemeinde der Zuversichtskirche das Haus auf – 2026 jährt sich das zum 50. Mal. Das Gebäude steht heute unter Denkmalschutz.",
+      "charakter": "bekennen",
+      "charakterLabel": "Bekennen & Beherbergen",
+      "icon": "🏠",
+      "farbe": "#7a5a3a",
+      "denkmal": true,
+      "jahre": "1938–1976",
+      "denkmalText": "Erinnerungsort — hier war von 1938 bis 1976 unser Gemeindehaus",
+      "adresse": "Cosmarweg 15–19, 13591 Berlin (früher Straße 360)",
+      "lat": 52.52557,
+      "lng": 13.16353,
+      "koordinatenStatus": "OSM/Nominatim Dez. 2026 (Gebäude als „August-Herrmann-Francke-Heim“ eingetragen), vor Ort validieren",
+      "layoutX": 0.8,
+      "layoutY": 0.22,
+      "radiusMeter": 70,
+      "seite": "https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09085529",
+      "hinweis": "🏠 Das Haus gehört heute nicht mehr der Gemeinde. Bitte bleib auf dem Gehweg und geh nicht aufs Grundstück.",
+      "labelSeite": "rechts"
     }
   ]
 }

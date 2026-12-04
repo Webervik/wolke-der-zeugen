@@ -10,7 +10,7 @@
 - **Orte tragen Bedeutung.** Jede Figur passt zu ihrem Ort: Maria Magdalena (Gärtnerszene!) an der Kirche Gartenstadt, Jeremia (Ackerkauf im Untergang) am Erinnerungsort Zuversichtskirche, Elia (Erschöpfung & leise Stimme) am Waldhaus …
 - **Moderne evangelische Frömmigkeit:** Zweifel (Thomas), Klage (Hiob), Gerechtigkeit (Amos), Mut (Esther), Gesehen-werden (Hagar, Bartimäus) — Themen, die Konfis heute betreffen, mit BasisBibel-Links zu jeder Geschichte.
 
-## Die 26 Zeug:innen an 13 Orten (wöchentliche Rotation)
+## Die 27 Zeug:innen an 14 Orten (wöchentliche Rotation)
 
 | Ort | Zeug:innen |
 |---|---|
@@ -27,6 +27,7 @@
 | 🌈 Kita Regenbogen (neben Heerstraße Nord) | Schifra (Ex 1: die Hebammen schützen die Kinder) |
 | 🌻 Kita Staaken-Gartenstadt | Samuel (1 Sam 3: »Rede, ich höre«) |
 | 🎒 Hort Staaken-Gartenstadt | Der Junge mit den Broten (Joh 6) |
+| 🏠 August-Hermann-Francke-Heim (Erinnerungsort, Cosmarweg 15–19, 1938–1976) | Petrus ★ (Apg 5,29 „Man muss Gott mehr gehorchen…“; Geste: Ketten abschütteln, Apg 12) |
 
 Kitas, Hort und Waldarche liegen direkt neben einer Kirche (`nebenAn` in `orte.json`): Auf der Karte hängen sie als kleine Medaillons an ihrer Kirche, in der Ortsansicht sind sie gegenseitig verlinkt. An Kitas, Hort und Seniorenzentrum bleibt die Kamera aus (`kameraAus`) und ein Hinweis bittet um Rücksicht (`hinweis`). Neue Figuren immer **hinten** in `figuren.json` anhängen (Spielstand-Code, siehe unten).
 
